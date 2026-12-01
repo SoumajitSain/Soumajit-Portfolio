@@ -723,3 +723,40 @@ button {
   border-color: #ff5a1f;
   color: #ff5a1f;
 }
+
+/* Prevent REALITY. from colliding with the right code card */
+.hero {
+  gap: 32px;
+}
+
+.hero-content {
+  max-width: 54%;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.8rem, 4.6vw, 4.5rem);
+  line-height: 1.02;
+}
+
+.hero-visual {
+  max-width: 44%;
+  z-index: 1;
+}
+
+/* Keep body text readable when viewed on narrow/scaled screens */
+.hero-description {
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.pf-card p,
+.pf-card li {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.pf-pill {
+  font-size: 0.88rem;
+}
